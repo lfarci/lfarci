@@ -48,9 +48,9 @@ Alongside these certifications, I hold several GitHub partner and delivery crede
   <a href="https://www.credly.com/badges/995f75ed-ca7f-4b8c-bd60-d4b3ed18dc65">
     <img src=".assets/certifications/github-copilot-proficient.png" alt="GitHub Copilot Pro Badge: Proficient" width="105" height="122">
   </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
+  &nbsp;
   <a href="https://www.credly.com/badges/4c3d3847-3f41-469d-8ba4-642c42fdd06e/public_url">
-    <img src=".assets/certifications/github-strategic-partner.png" alt="FY27 GitHub Strategic Partner" width="120" height="120">
+    <img src=".assets/certifications/github-strategic-partner.png" alt="FY27 GitHub Strategic Partner" width="122" height="122">
   </a>
 </p>
 
